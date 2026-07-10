@@ -1,0 +1,6 @@
+{
+  "name": "Laboratorio IoT Industrial",
+  "description": "Panel de control HMI, simulador de terminal de instalación maestro, explorador de repositorio de código (50+ scripts de automatización, docker-compose, configs) y libro técnico para la implementación local de un laboratorio IoT industrial en Raspberry Pi 4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
